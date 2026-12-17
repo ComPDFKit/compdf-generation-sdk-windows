@@ -1,0 +1,12 @@
+**/[Bb]in/
+**/[Oo]bj/
+**/Output/
+.vs/
+*.user
+*.suo
+*.pfx
+*.pem
+*.key
+*.p12
+*.model
+license_key*.xml

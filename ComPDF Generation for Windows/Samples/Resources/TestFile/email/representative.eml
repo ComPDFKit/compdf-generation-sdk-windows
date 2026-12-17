@@ -1,0 +1,78 @@
+From: Alex Morgan <alex.morgan@example.test>
+To: Product Team <team@example.test>
+Cc: Jordan Lee <jordan.lee@example.test>
+Subject: Quarterly review summary
+Date: Mon, 21 Sep 2026 10:30:00 +0800
+Message-ID: <quarterly-review-20260921@example.test>
+MIME-Version: 1.0
+Content-Type: multipart/mixed; boundary="mixed-boundary"
+
+--mixed-boundary
+Content-Type: multipart/related; boundary="related-boundary"; type="multipart/alternative"
+
+--related-boundary
+Content-Type: multipart/alternative; boundary="alternative-boundary"
+
+--alternative-boundary
+Content-Type: text/plain; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+Hi team,
+
+Please find the summary of the quarterly review below. The meeting notes are attached.
+
+- Revenue: +18% year over year
+- Support: response time -25%
+
+Best regards,
+Alex Morgan
+--alternative-boundary
+Content-Type: text/html; charset=utf-8
+Content-Transfer-Encoding: 7bit
+
+<!doctype html><html><body><p>Hi team,</p><p>Please find the summary of the quarterly review below. The meeting notes are attached.</p><table style="border-collapse:collapse"><tr><th style="border:1px solid #ccc;padding:4px 8px">Item</th><th style="border:1px solid #ccc;padding:4px 8px">Status</th></tr><tr><td style="border:1px solid #ccc;padding:4px 8px">Revenue</td><td style="border:1px solid #ccc;padding:4px 8px">+18% year over year</td></tr><tr><td style="border:1px solid #ccc;padding:4px 8px">Support</td><td style="border:1px solid #ccc;padding:4px 8px">Response time -25%</td></tr></table><p><img src="cid:logo@example.test" alt="ComPDFKit logo"></p><p>Best regards,<br>Alex Morgan</p></body></html>
+--alternative-boundary--
+--related-boundary
+Content-Type: image/png
+Content-Transfer-Encoding: base64
+Content-ID: <logo@example.test>
+Content-Disposition: inline; filename="logo.png"
+
+iVBORw0KGgoAAAANSUhEUgAAATQAAAA8CAMAAADfe7Z0AAAA6lBMVEUAAAASHT8SHj8QHEARHz8Q
+IEASHj4QF0ARHT8RHj8QHDsSHT4SHj4SHT8RHj4RHj8RHj8SHUASHj4RHT8QHj4SHUA4YvAxvZg3
+Y+8QG0Awu5cQIEARHT03Y/E4Y/IwvJhYx60SHkAxvJkxvJc5YvEwvJg4YvEwu5c4YvEUHDw1Yu8w
+upo0kcQ4kcE3aes4Y+8yvJgwupcwvJkwvJkSHj8xvJg4Y/H///9KxKVkzLHm6/3m9/I3buacsfhR
+dvNqivTN2Pvy9f6NpfeY3svP7uhEbfK0xPpdhu7N4/Cnxe2Osuyx5tiL2cQ+wJ/Ty5hyAAAANHRS
+TlMAYN9AvyCAEL/vIJCgn3Dfz6B/r29Q399CMEAwT++/v/qA7+/Pz4CAX0AwMCAQ76CfYF9QgAVD
+gQAABR9JREFUeNrt2nl/kzAcx/Ef0CxkDIo91LnL+75lm7fzvp//07Gl0G9IoEtm8KUun7/qmIW+
+y5JAS0Tnd3cOTLp6k3xV1w+M2yVf2fkDi66Tb96uDdrOPfLN2jmw6Tb5Zh1YdZ58Hs2jdeXR/oY8
+mkczqF+01+8+HT1vdvFc1bWHd+n01iX28dXzQ71n++gxndq6yN5CqomG7tBprdXsDc6yFWh7ZBCb
+BtNok/6v2sxeQWkV2mU6rigWRZkYBOSmdCA3Xouo7tagUTrBW4WNjfB8tGx9vNg2P96gmBeRlqkZ
+0BCtbjMupEI3bCGeUXneoFDLt4mwUQ/PB7Pq+c+QGRrM3KBNCqXEKRpKul1GlmgwU9E2yjeoC+3d
+oRu0UaGVukWDWrdLaoUGMzu012/doE2LKhHmon6cOUVDkeqCMgs0DjM7tE+HDtCw/7zcJduoANcd
+oQVR2WRYnWp4iRsRNmGX2CinoPEcZmWczePHor05dIM2UvYf4NW5QFvin1lMBtjFGtVl2CU2qslo
+Yxyz0jFoRw7QcCxD/CBZvO+cqqIkDmdHMUgiWhbN4/Nts3k/WcCwSTrAL2lovCjjbS5r2KUJWqqZ
+8fqAOGOlaFideMqI1jR68f7i00Y/TdAwojHpAIQ8f6/H0pqhFmGL3+Axpj6e1AM6V9AURLhou9w2
+QxtpZhjTNgoUAK116ny/r2WEVu9l0PhRPG8BFAhtYQC0XBrE8Tjn7WhxBxqOIjFBg5k92lGrmT1a
+vnKyXC+UAglNOgdFWqC1djTRgYZRbWyCBjN7NHm98X3/5GhYCaxYNoh8eZXFgdaV4Boa/Ntdpuos
+kTAp+Vhg1oqWhKFYPFcYbgOtZUi7eHI0huEZKccisvLxEGtQVq9SOEXDet3KiV1aPNxS0bBKyNvR
+mCyqFeH51HWk1TrtjTwJ7J8cbRNH21Ion4ZbOI3YYsZl0utNpXErkP7zJChLBH7NBVqx+ZtoH34D
+LepCw8a0uRbJlq9xLMsyjE1A02Ou0ELeO5r9mYbl07ZuyKpXjbNL4OBXoV0iV2hFao/22dGfJ1uF
+Nm5bnoataKERWkIdaJE6EYhQqolWXyBnNmj6RPDMHg0QgNGKFdDw99CqpV/37DkwWHIUQz7Ftaox
+mr7k+GCNhrAWN0Qr7NDG6aK1AIPQCRe3y9knwSraAK2HxW2sX56PBvO2dDRhf6bp5zBcNJDAAI0R
+EcctEzu0Vy4uo3CtrF8F8HL3+piWu0bD4M8M0OQ5v5haoekX7D+ePW1kihZpo+poOb5k2CTNnu7R
+eFjt0hSNMgxrClr/t4bw9yk2lyeaWL7wCK8FA0/gGA23FAMjNOwUxwa0Pm9C6qeayKp/yvfXcvnW
+xmSxgTtGY5N6WiQLNCYwrB2Pho7coNG4XmMnkyCJC/1dL9J1Ij7C8tQFmh6zQaMMC18VDfvt74MV
+PuxchVJtKERRr5L6QsvIAg3vdcjb0QoRBn1+hMc0tTNdm8QW9YSWkRUa3uuBipbhflqfHxazjfbz
+DGow6wct3iJbNIrADTRoAq2nryVQECtXO1BLBG7PMuoBTeQJ9miBRgnuEgGtPAeAtmOgZo0GnCCJ
+Z6UTRkp8moxnG5KA07/S8sMp2rX+qhWi09rtji/1ebRV3ez6wu1zj9bd3QdXz1bdfyn3+dvXLx9e
+NPJoehf2j8ujeTSPZpZH+xvyaB7tz3THyuwy+Wbdu2KDtke+eTds0J6Qr2zP3OwG+aoeXTMSu7J3
+gU5tvwBmTa9aB6ij2QAAAABJRU5ErkJggg==
+--related-boundary--
+--mixed-boundary
+Content-Type: text/plain; charset=utf-8; name="meeting-notes.txt"
+Content-Transfer-Encoding: base64
+Content-Disposition: attachment; filename="meeting-notes.txt"
+
+UXVhcnRlcmx5IHJldmlldyBub3Rlcw0KDQotIFJldmVudWUgZ3JldyAxOCBwZXJjZW50IHllYXIgb3ZlciB5ZWFyLg0KLSBTdXBwb3J0IHJlc3BvbnNlIHRpbWUgaW1wcm92ZWQgYnkgMjUgcGVyY2VudC4NCi0gTmV4dCByZXZpZXc6IE5vdmVtYmVyIDEyLCAyMDI2Lg0K
+--mixed-boundary--
